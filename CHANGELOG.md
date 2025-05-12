@@ -3,3 +3,4 @@
 - 2025-05-11: reduce contract size
 - 2025-05-11: add .env.example
 - 2025-05-11: add batch mint support
+- 2025-05-12: fix royalty calculation
