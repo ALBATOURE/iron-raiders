@@ -7,3 +7,4 @@
 - 2025-05-13: wire up wallet connect
 - 2025-05-14: fix mint logic edge case
 - 2025-05-24: add metadata generation script
+- 2025-05-24: add whitelist merkle verification
