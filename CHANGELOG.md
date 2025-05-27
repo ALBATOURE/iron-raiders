@@ -9,3 +9,4 @@
 - 2025-05-24: add metadata generation script
 - 2025-05-24: add whitelist merkle verification
 - 2025-05-24: clean up unused imports
+- 2025-05-27: add pinata upload helper
