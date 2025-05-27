@@ -11,3 +11,4 @@
 - 2025-05-24: clean up unused imports
 - 2025-05-27: add pinata upload helper
 - 2025-05-27: add frontend skeleton
+- 2025-05-27: reduce contract size
